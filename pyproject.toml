@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qwen-audio-live-sample"
+version = "0.1.0"
+description = "Qwen Audio realtime websocket sample"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24",
+    "python-dotenv>=1.0",
+    "websockets>=15",
+]
+
+[project.scripts]
+qwen-audio-live = "qwen_audio_live.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
